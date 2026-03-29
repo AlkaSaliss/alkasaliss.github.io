@@ -9,6 +9,14 @@ import BallCanvas from './technologies/TechnoBall'
 
 const main_technologies = [
     {
+        name: 'aws',
+        icon: '/static/images/technos/aws.png',
+    },
+    {
+        name: 'databricks',
+        icon: '/static/images/technos/databricks.png',
+    },
+    {
         name: 'python',
         icon: '/static/images/technos/python.png',
     },
@@ -17,17 +25,10 @@ const main_technologies = [
         icon: '/static/images/technos/linux.png',
     },
     {
-        name: 'git',
-        icon: '/static/images/technos/git.png',
-    },
-    {
         name: 'sql',
         icon: '/static/images/technos/sql.png',
     },
-    {
-        name: 'aws',
-        icon: '/static/images/technos/aws.png',
-    },
+    
     {
         name: 'docker',
         icon: '/static/images/technos/docker.png',
@@ -125,8 +126,8 @@ const TypedTitle = ({ text, onComplete }) => (
 
 const SocialLinks = () => (
     <div className="flex flex-wrap justify-center gap-5">
-        <SocialLink href="https://github.com/AlkaSaliss" icon="mdi:github" />
         <SocialLink href="https://www.linkedin.com/in/alkai" icon="mdi:linkedin" />
+        <SocialLink href="https://github.com/AlkaSaliss" icon="mdi:github" />
         <SocialLink href="https://stackoverflow.com/users/7437524/alka" icon="devicon-plain:stackoverflow-wordmark" />
     </div>
 )
@@ -139,15 +140,12 @@ const SocialLink = ({ href, icon }) => (
     </a>
 )
 
-const TechnologiesSection = ({ technologies, title, toolkitName, variants, className = 'w-full', useStaticIcons = false }) => (
+const TechnologiesSection = ({ technologies, title, variants, className = 'w-full', useStaticIcons = false }) => (
     <div className={className}>
         <motion.div variants={{...variants, ...technologiesVariant}} initial="hidden" animate="visible">
             <div className="section-panel glass-panel glass-panel-strong">
                 <div className="mb-4 flex items-center justify-between gap-3">
                     <div className="section-kicker">Toolkit</div>
-                    <div className="rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-primary">
-                        {toolkitName}
-                    </div>
                 </div>
                 <div className="mb-6 text-sm leading-6 text-base-content/75">
                     {title}
@@ -191,31 +189,31 @@ const HomePage = () => {
         <div className="homepage min-h-screen">
             <div className="page-frame flex flex-col justify-start items-center gap-6 min-h-screen pt-32 pb-10">
                 <div className="w-full max-w-5xl section-panel glass-panel glass-panel-strong">
-                    <div className="section-kicker mb-6">Available for freelance work</div>
+                    <div className="section-kicker mb-6">Available for freelancing or Permanent position</div>
                     <div className="flex flex-col gap-8">
                         <div className="space-y-4">
-                            <p className="text-sm uppercase tracking-[0.32em] text-base-content/50 text-center">Data Engineering · Data Science · ML</p>
+                            <p className="text-sm uppercase tracking-[0.32em] text-base-content/50 text-center">Data Engineering / Data Ops · Data Science · Machine Learning</p>
                             <div className="space-y-3">
                                 <TypedTitle text="Mahamadou ABOUBACAR" onComplete={() => setDisplayRole(true)} />
-                                {displayRole && <TypedTitle text="Senior Freelance Consultant" onComplete={() => setDisplayML(true)} />}
-                                {displayML && <TypedTitle text="Building reliable data and AI products" onComplete={() => setDisplayTechnologies(true)} />}
+                                {displayRole && <TypedTitle text="Lead Data Consultant" onComplete={() => setDisplayML(true)} />}
                             </div>
                             <p className="mx-auto max-w-2xl text-center text-base leading-7 text-base-content/72">
-                                I design production-ready data platforms, machine learning solutions, and polished user-facing demos with a strong focus on clarity, performance, and maintainability.
+                                I design and administer production-ready data platforms. I can help you build machine learning solutions from business requirements framing to model experimentation and industrialization.
+                                Based on my experience with previous customers, I also intervene in users training and upskilling in data platform usage.
                             </p>
                         </div>
 
                         <div className="space-y-3">
-                            <div className="text-center text-xs uppercase tracking-[0.3em] text-primary/70">Connect</div>
+                            <div className="text-center text-xs tracking-[0.3em] text-primary/70">Let's Connect</div>
                             <SocialLinks />
                         </div>
                     </div>
                 </div>
 
-                {displayTechnologies && (
+                {displayRole && (
                     <div className="grid w-full max-w-5xl gap-6 md:grid-cols-2">
-                        <TechnologiesSection className="w-full" technologies={main_technologies} toolkitName="Core" title="Main technologies and tools I use across data engineering, ML, and cloud delivery." variants={technoUp} useStaticIcons={isMobile} />
-                        <TechnologiesSection className="w-full" technologies={mobile_web_technologies} toolkitName="Labs" title="Side-project stack for mobile, on-device ML, systems languages, and frontend experimentation." variants={technoDown} useStaticIcons={isMobile} />
+                        <TechnologiesSection className="w-full" technologies={main_technologies} title="Main tools I use daily across my data engineering, ML/AI and cloud projects for my clients" variants={technoUp} useStaticIcons={isMobile} />
+                        <TechnologiesSection className="w-full" technologies={mobile_web_technologies} title="Side-project stack for mobile, on-device ML, systems languages, and frontend experimentation." variants={technoDown} useStaticIcons={isMobile} />
                     </div>
                 )}
             </div>

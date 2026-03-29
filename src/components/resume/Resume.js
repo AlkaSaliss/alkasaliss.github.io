@@ -1,4 +1,3 @@
-import React from "react"
 import SkillBlock from "./SkillBlock"
 import Skills from "./Skills"
 import Education from "./Education"
@@ -20,24 +19,23 @@ const Resume = ({ navBarHeight }) => {
             src="/static/images/alka3.jpg"
             className="rounded-full w-32 h-32 md:w-52 md:h-52 border-4 border-primary/20 p-1"
           />
-          <h2 className="text-xl md:text-2xl mt-5 font-semibold text-center">Mahamadou S. ABOUBACAR A.</h2>
-          <h4 className="text-base md:text-lg text-base-content/80">Senior Consultant</h4>
+          <h2 className="text-xl md:text-2xl mt-5 font-semibold text-center">Mahamadou ABOUBACAR</h2>
+          <h4 className="text-base md:text-lg text-base-content/80">Tech Lead Data Consultant</h4>
           <h5 className="text-sm md:text-base tracking-wide text-base-content/60 text-center">
-            Data Science | Data Engineering
+            Data Engineering | Data Science | Machine Learning
           </h5>
           <hr className="border-t border-base-content/20 w-full my-6" />
           <p className="text-sm md:text-base mb-4 rounded-full border border-primary/15 bg-primary/8 px-4 py-2 text-primary">
-            Currently working as Freelance Data Engineer consultant
+            Currently working as Freelance - Tech Lead Analytics Data Lab Platform
           </p>
           <p className="text-sm md:text-base text-justify leading-7 text-base-content/78">
             I've worked for {new Date().getFullYear() - 2018}+ years across
-            various data science and data engineering roles. I started my career
+            various data engineering and machine learning roles. Started
             as a Research Engineer in machine learning for cyber security, then
-            switched to computer vision applied to video surveillance images
-            analysis.
+            switched to computer vision applied to security video analytics.
             <br />
             I later joined Quantmetry (a cutting edge AI consulting company,
-            later acquired by Capgemini) as a senior data scientist consultant
+            acquired by Capgemini) as a senior data scientist consultant
             and worked for various customers ranging from public, defense,
             transportation, energy sectors on various subjects such as tweets
             analysis app, web scraping app for supply chain, Reliable AI
@@ -69,39 +67,50 @@ const Resume = ({ navBarHeight }) => {
             <Experience
               startYear="July 2024"
               endYear="Now"
-              jobName="Senior Freelance Data Engineer"
-              company="Customer in Energy Sector"
-              team="DataLab"
+              jobName="Tech Lead - Analytics Data Platform"
+              company="EDF Power Solutions, France"
+              team="DataLab - Analytics"
               showSubjectList={false}
-              subject="I work as an admin/tech lead on an Analytics platform, based on AWS services. I create data ingestion pipelines to bring data from multiple sources (api, s3, databases, ...) on this platform for end users to conduct their use cases. I also lead training sessions to onboard new users on the platform. Finally, I serve as intermediary the product company and end users to report bugs, issues and feature requests."
-              methods="Data Ingestion, ETL pipelines, Platform Engineering"
-              tools="Python, AWS S3/Athena/Redshift/Sagemaker/Glue/Quicksight, Pandas/Polars , Jupyter, Terraform/Terragrunt"
+              subject="I helped my customer deploy a Databricks Datalab platform for analytics and ML for all EDF users from various countries and Business Units. I'm currently administering the platform, conducting users upskilling and support sessions, creating data ingestion pipelines from multiple sources (external APIs/Databases, other AWS sources (S3, redshift, RDS, ...)) to help users get data they need for their use cases."
+              methods="Data Ingestion, ETL pipelines, Platform Engineering, Monitoring & Alerting"
+              tools="Databricks / Spark / SQL, AWS (S3, Athena, Redshift, Sagemaker, Glue, IAM), Gitlab, Terraform/Terragrunt"
             />
             <Experience
               startYear="October 2021"
               endYear="June 2024"
               jobName="Senior Consultant Data Scientist | Data Engineer"
-              company="Quantmetry (acquired by Capgemini), Paris, France"
+              company="Quantmetry | Capgemini, France"
               team="Computer Vision"
               showSubjectList={true}
               subject={[
-                "Worked 2 years at EDF Renouvelables, as tech lead data engineer of a team that builds AWS data pipelines (Lambda/SQS, S3, Athena, Redshift, RDS, EventBridge, Grafana) to ingest and process data coming from solar power sites around the world. The curated data is then used by sites and assets managers to calculate some KPI to assess solar energy production performance",
-                "Built a Streamlit web app for a customer in Transport sector, to allow them to analyze multiple data sources and produce a formatted Excel report. The app cut the analysis time from 1-2 weeks to less than 10mins, allow users to focus on analysis interpretation and ",
-                "Worked with various customer on different subjects, such as POC on uncertainty estimation for satellite images segmentation, tweets scrapping and analysis (topic modelling, sentiment analysis), web scraping for supply chain, training content creation on reliable AI topics, ...",
+                "Worked 2 years at EDF Renouvelables, as tech lead data engineer in a team that builds AWS data pipelines (Lambda/SQS, S3, Athena, Redshift, RDS, EventBridge, Grafana) to ingest and process data coming from solar power sites around the world. The curated data is then used by sites and assets managers to calculate some KPI to assess solar energy production performance",
+                "Built a Web data app (Streamlit) for a customer in Transport sector, to allow them to analyze multiple data sources and produce a formatted Excel report. The app cut the analysis time from 1-2 weeks to less than 10mins, allow users to focus on analysis interpretation and ",
+                "Did consulting work with various customers on different subjects, such as implementing uncertainty quantification techniques in images segmentation of customer in Defense sector, tweets scrapping and analysis (topic modelling, sentiment analysis), web scraping for supply chain, training content creation on reliable AI topics, ...",
               ]}
               methods="Data ingestion | Data processing | Machine learning | Deep learning | Data analysis/visualization | Software engineering"
-              tools="Python | AWS | Pytorch | Scikit-learn | Docker | Linux | Spark"
+              tools="AWS | Python | Spark | Pytorch | Scikit-learn | Docker | Linux | Git"
             />
             <Experience
               startYear="Nov 2018"
               endYear="Oct 2021"
               jobName="Research Engineer - Machine Learning"
-              company="Atos, Paris region, France"
+              company="Atos, France"
               team="Machine Intelligence for Cyber Security"
               showSubjectList={true}
               subject={[
+                <>
+                  Worked on machine learning based frameworks for Cyber threat detection. Created a patent for Insiders threat detection using profiling (
+                  <a
+                    href="https://shorturl.at/ucnw8"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    className="link link-primary"
+                  >
+                    link
+                  </a>
+                  )
+                </>,
                 "Developed computer vision segmentation models for video surveillance analysis",
-                "Worked on machine learning based frameworks for anomaly detection in cyber security",
               ]}
               methods="Machine learning | Deep learning | Data analysis/visualization | Software engineering"
               tools="Python | Pytorch | Tensorflow/Keras | Scikit-learn | Docker | Linux | Spark"
@@ -113,7 +122,7 @@ const Resume = ({ navBarHeight }) => {
               company="Equancy, Paris, France"
               team="Data Intelligence"
               showSubjectList={false}
-              subject="Deep learning based approaches for 'translating natural language questions to SQL queries'"
+              subject="Developed a tool to convert natural language questions from business users into SQL queries, to help them gain insight from enterprise data. Used deep learning based sequence-to-sequence models."
               methods="Sequence-to-sequence Deep Learning models"
               tools="Python | Tensorflow/Keras | Spacy | Scikit-learn | AWS"
             />
@@ -121,10 +130,10 @@ const Resume = ({ navBarHeight }) => {
               startYear="June 2017"
               endYear="Aug 2017"
               jobName="Statistician intern"
-              company="Le Crédit Lyonnais (LCL), Paris region, France"
+              company="Le Crédit Lyonnais (LCL Bank), Paris region, France"
               team="Quantitative Models Validation"
               showSubjectList={false}
-              subject="Anomaly analysis on credit risk data"
+              subject="Conducted a study to investigate anomalies observed in credit risk related customer data"
               methods="Regression models | Exploratory data analysis"
               tools="SAS"
             />
@@ -135,8 +144,8 @@ const Resume = ({ navBarHeight }) => {
               company="Laboratoire de Recherches Economiques et Monétaires (LAREM), Dakar, Sénégal"
               team="LAREM"
               showSubjectList={false}
-              subject="Determinant of innovation in small & medium enterprises in Ivory-Coast"
-              methods="Multivariate Probit models | Exploratory data analysis"
+              subject="Did a study on factors that influence innovation in small & medium enterprises in Ivory-Coast"
+              methods="Multivariate Probit models | Exploratory data analysis | Statistical "
               tools="R | Stata"
             />
         </div>
@@ -154,7 +163,7 @@ const Resume = ({ navBarHeight }) => {
               endYear={2018}
               degree="Engineering degree in Data Science / Statistics / Data Engineering"
               schoolName="ENSAI - Rennes, France"
-              major="Machine Learning Modeling | Statistics/Econometrics | Big Data technologies | Software & Web Development"
+              major="Machine Learning Modeling | Statistics/Econometrics | Big Data Engineering | Software & Web Development"
             />
             <Education
               startYear={2012}
@@ -173,7 +182,7 @@ const Resume = ({ navBarHeight }) => {
               />
               <Skills skill="Data warehouse (Redshift, RDS)" progress={74} />
               <Skills
-                skill="Data processing (Pandas, Polars, PySpark)"
+                skill="Data processing (Pandas, Polars, Spark)"
                 progress={90}
               />
               <Skills

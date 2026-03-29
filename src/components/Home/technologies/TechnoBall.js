@@ -1,6 +1,6 @@
 //TechnoBall.js
 
-import React, { Suspense } from 'react'
+import { Suspense } from 'react'
 import { Canvas } from '@react-three/fiber'
 import {
   Decal,
@@ -16,7 +16,7 @@ const Ball = (props) => {
   const [decal] = useTexture([props.imgUrl])
 
   return (
-    <Float speed={7} rotationIntensity={1.35} floatIntensity={2}>
+    <Float speed={4.2} rotationIntensity={2} floatIntensity={2}>
       <ambientLight intensity={0.25} />
       <directionalLight position={[0, 0, 0.05]} />
       <mesh castShadow receiveShadow scale={2.75}>
