@@ -10,6 +10,127 @@ html, body, #root {
 body {
     display: flex;
     flex-direction: column;
+    background: #050507;
+    color: #E8FDF3;
+}
+
+html[data-theme="neonGlass"] {
+    --neon-primary: #00FF7A;
+    --neon-primary-soft: rgba(0, 255, 122, 0.12);
+    --neon-cyan: rgba(139, 209, 238, 0.12);
+    --glass-bg: rgba(11, 11, 13, 0.82);
+    --glass-bg-strong: rgba(11, 11, 13, 0.94);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-shadow: rgba(0, 0, 0, 0.65);
+    --panel-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -2;
+    background: rgba(255, 255, 255, 0.015);
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background: transparent;
+    box-shadow:
+        10vw 9rem 0 7rem rgba(0, 255, 122, 0.05),
+        82vw 14rem 0 6rem rgba(139, 209, 238, 0.04),
+        58vw 80vh 0 7rem rgba(0, 255, 122, 0.035);
+    filter: blur(110px);
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+        var(--panel-shadow),
+        0 0 0 1px rgba(0, 255, 122, 0.04);
+}
+
+.glass-panel-strong {
+    background: var(--glass-bg-strong);
+}
+
+.glass-panel-hover {
+    transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.glass-panel-hover:hover {
+    border-color: rgba(0, 255, 122, 0.24);
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.03) inset,
+        var(--panel-shadow),
+        0 0 24px rgba(0, 255, 122, 0.12);
+    transform: translateY(-1px);
+}
+
+.section-panel {
+    border-radius: 1.75rem;
+    padding: 1.5rem;
+}
+
+.section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.8rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(0, 255, 122, 0.18);
+    background: rgba(0, 255, 122, 0.08);
+    color: #D7FCE8;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.section-kicker::before {
+    content: "";
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background: var(--neon-primary);
+    box-shadow: 0 0 12px rgba(0, 255, 122, 0.45);
+}
+
+.tab-shell {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    border-radius: 9999px;
+}
+
+.tab-pill {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9999px;
+    padding: 0.8rem 1.15rem;
+    color: rgba(232, 253, 243, 0.72);
+    background: rgba(255, 255, 255, 0.02);
+    transition: border-color 160ms ease, color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.tab-pill:hover {
+    border-color: rgba(0, 255, 122, 0.2);
+    color: #E8FDF3;
+}
+
+.tab-pill-active {
+    color: #04110b;
+    background: rgba(0, 255, 122, 0.92);
+    border-color: rgba(0, 255, 122, 0.92);
+    box-shadow: 0 0 20px rgba(0, 255, 122, 0.18);
 }
 
 .app-container {
@@ -27,20 +148,29 @@ body {
     position: relative;
 }
 
+.page-frame {
+    width: min(1200px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
 .custom-list {
-    list-style-type: none; /* Remove default bullets */
+    list-style-type: none;
     padding: 0;
-  }
-  
-  .custom-list li {
+}
+
+.custom-list li {
     position: relative;
-    padding-left: 1.5em; /* Space for the custom symbol */
-  }
-  
-  .custom-list li::before {
-    content: '👉🏼'; /* '•' Custom symbol (e.g., a bullet) */
+    padding-left: 1.5em;
+}
+
+.custom-list li::before {
+    content: '';
     position: absolute;
-    left: 0;
-    color: 'primary'; /* Customize the color if needed */
-  }
-  
+    left: 0.2em;
+    top: 0.55em;
+    width: 0.55em;
+    height: 0.55em;
+    border-radius: 9999px;
+    background: var(--neon-primary);
+    box-shadow: 0 0 18px rgba(0, 255, 122, 0.35);
+}

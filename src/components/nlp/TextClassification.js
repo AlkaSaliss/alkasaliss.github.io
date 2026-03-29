@@ -5,6 +5,8 @@ import { BarChart, Bar, XAxis, Tooltip, ResponsiveContainer } from "recharts"
 
 env.allowLocalModels = false
 
+const NEON_PRIMARY = "#00FF7A"
+
 const components = {
   DropdownIndicator: null,
 }
@@ -66,6 +68,36 @@ const TextClassification = () => {
   const [classificationText, setClassificationText] = useState("")
   const [classificationResult, setClassificationResult] = useState(null)
   const [classifier, setClassifier] = useState(null)
+
+  const selectStyles = {
+    control: (base, state) => ({
+      ...base,
+      backgroundColor: "rgba(255,255,255,0.06)",
+      borderColor: state.isFocused
+        ? "rgba(0,255,122,0.65)"
+        : "rgba(255,255,255,0.16)",
+      boxShadow: state.isFocused
+        ? "0 0 0 1px rgba(0,255,122,0.55), 0 0 22px rgba(0,255,122,0.18)"
+        : "none",
+      backdropFilter: "blur(12px)",
+      WebkitBackdropFilter: "blur(12px)",
+      color: "#E8FDF3",
+    }),
+    input: (base) => ({ ...base, color: "#E8FDF3" }),
+    placeholder: (base) => ({ ...base, color: "rgba(232,253,243,0.6)" }),
+    singleValue: (base) => ({ ...base, color: "#E8FDF3" }),
+    multiValue: (base) => ({
+      ...base,
+      backgroundColor: "rgba(0,255,122,0.12)",
+      border: "1px solid rgba(0,255,122,0.28)",
+    }),
+    multiValueLabel: (base) => ({ ...base, color: "#E8FDF3" }),
+    multiValueRemove: (base) => ({
+      ...base,
+      color: "rgba(232,253,243,0.8)",
+      ":hover": { backgroundColor: "rgba(0,255,122,0.18)", color: "#E8FDF3" },
+    }),
+  }
 
   useEffect(() => {
     const loadModel = async () => {
@@ -133,8 +165,8 @@ const TextClassification = () => {
   }
 
   return (
-    <div className="container mx-auto p-4 flex flex-col items-center text-center">
-      <p className="mb-4 w-2/3">
+    <div className="mx-auto flex w-full max-w-5xl flex-col items-center gap-6 p-4 text-center">
+      <p className="max-w-3xl text-base leading-7 text-base-content/72">
         This page provide zero-shot text classification using a model embedded
         directly in browser. Zero-shot classification allows you to provide an
         input text and a set of candidate categories, and the model will return
@@ -142,25 +174,26 @@ const TextClassification = () => {
         <br />
         Enter the text you want to classify and add labels:
       </p>
-      <div className="flex mb-4 w-1/2">
+      <div className="glass-panel w-full rounded-[28px] p-5 md:p-6">
+      <div className="flex w-full flex-col gap-4 lg:flex-row">
         <textarea
-          className="textarea textarea-bordered w-full mt-1"
+          className="textarea textarea-bordered mt-1 min-h-44 w-full bg-white/[0.03]"
           rows={4}
           value={classificationText}
           onChange={(e) => setClassificationText(e.target.value)}
           placeholder="Type your text here..."
         />
-        <div className="ml-4 flex flex-col space-y-2">
-          <button className="btn" onClick={setExample1}>
+        <div className="flex flex-col gap-2 lg:w-72">
+          <button className="btn btn-outline btn-primary" onClick={setExample1}>
             Example 1 (sentiment analysis)
           </button>
-          <button className="btn" onClick={setRandomExample}>
+          <button className="btn btn-outline btn-primary" onClick={setRandomExample}>
             Random Example
           </button>
         </div>
       </div>
-      <div className="mb-4 w-1/2">
-        <label className="block text-sm font-medium text-gray-300">
+      <div className="mt-4 w-full">
+        <label className="mb-2 block text-left text-sm font-medium text-base-content/70">
           Labels
         </label>
         <CreatableSelect
@@ -174,15 +207,19 @@ const TextClassification = () => {
           onKeyDown={handleKeyDown}
           placeholder="Type and press enter to add candidate label..."
           value={classificationLabels}
+          styles={selectStyles}
           className="w-full"
         />
       </div>
-      <button className="btn border-green-200" onClick={handleClassify}>
+      <div className="mt-5 flex justify-center">
+      <button className="btn btn-primary min-w-44" onClick={handleClassify}>
         Classify
       </button>
+      </div>
+      </div>
       {classificationResult && (
-        <div className="mt-4 w-1/3">
-          <h2 className="text-xl font-bold mt-8">Classification Results</h2>
+        <div className="glass-panel w-full rounded-[28px] p-5 md:p-6">
+          <h2 className="mb-6 text-xl font-bold">Classification Results</h2>
           <ResponsiveContainer width="100%" height={300}>
             <BarChart
               data={classificationResult.labels.map((label, index) => ({
@@ -198,7 +235,7 @@ const TextClassification = () => {
             >
               <XAxis dataKey="label" />
               <Tooltip />
-              <Bar dataKey="score" fill="#cbd5e1" />
+              <Bar dataKey="score" fill={NEON_PRIMARY} />
             </BarChart>
           </ResponsiveContainer>
         </div>

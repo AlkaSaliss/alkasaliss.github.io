@@ -12,6 +12,8 @@ import ops from 'ndarray-ops'
 const MODEL_URL_FER = "/static/models/fer.onnx"
 const MODEL_URL_RAG = "/static/models/rag.onnx"
 
+const NEON_PRIMARY = "#00FF7A"
+
 const faceModelName = tf_face_detector.SupportedModels.MediaPipeFaceMesh
 const detectorConfig = {
     runtime: 'tfjs',
@@ -80,7 +82,7 @@ const DemoClassi = () => {
                 const predictions = await handlePredictDemoclassi(video, face)
 
                 ctx.beginPath()
-                ctx.strokeStyle = "#45ff6a"
+                ctx.strokeStyle = NEON_PRIMARY
                 ctx.lineWidth = 5
 
                 ctx.moveTo(face.box.xMin, face.box.yMin)
@@ -90,7 +92,7 @@ const DemoClassi = () => {
                 ctx.lineTo(face.box.xMin, face.box.yMin)
 
                 ctx.scale(-1, 1)
-                const [fontSize, fontFamily, fontColor, textAlign, textBaseline] = [1.25, "cursive", "#45ff6a", "right", "top"]
+                const [fontSize, fontFamily, fontColor, textAlign, textBaseline] = [1.25, "cursive", NEON_PRIMARY, "right", "top"]
                 ctx.font = `${fontSize}em ${fontFamily}`
                 ctx.textAlign = textAlign
                 ctx.textBaseline = textBaseline
@@ -214,12 +216,12 @@ const DemoClassi = () => {
                 }
             </div>
             <div className='col-span-4 flex flex-col items-center'>
-                <div className="alert alert-info bg-gray-300">
+                <div className="alert glass-panel">
                     <div>
                         <span>If camera not showing after clicking the button, make sure you access the website via <strong>https</strong></span>
                     </div>
                 </div>
-                <div className="alert alert-info mt-10 bg-gray-300">
+                <div className="alert glass-panel mt-10">
                     <div>
                         <span>All AI models involved here are embedded directly in your browser! So, No data sent to any obscur server! Yeah We are RGPD compliant!!!</span>
                     </div>
@@ -231,7 +233,7 @@ const DemoClassi = () => {
             </div>
             <div className='col-span-12 flex justify-center my-12'>
                 <button
-                    className="btn"
+                    className="btn btn-primary"
                     onClick={handlePlayClick}
                 >
                     {isPlaying ? 'Pause Camera' : 'Start Face Detection'}

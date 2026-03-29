@@ -64,7 +64,7 @@ const Axis = (props) => {
         .merge(labelTextSelector)
         .attr('y', axisLabelPositionY)
         .attr('x', axisLabelPositionX)
-        .attr('fill', 'black')
+        .attr('fill', 'currentColor')
         .text(axisLabelText)
         .attr('transform', rotation)
 

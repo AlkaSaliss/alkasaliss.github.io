@@ -7,26 +7,29 @@ import Experience from "./Experience"
 const Resume = ({ navBarHeight }) => {
   return (
     <div
-      className="flex flex-col md:flex-row min-h-screen"
+      className="min-h-screen"
       style={{ paddingTop: navBarHeight }}
     >
-      <div className="w-full md:w-2/5 bg-gray-800 p-4 md:overflow-y-auto">
-        <div className="flex flex-col items-center mt-5">
+      <div className="page-frame flex flex-col gap-6 pb-10 md:flex-row">
+        <div className="w-full md:w-[24rem] md:flex-shrink-0">
+          <div className="section-panel glass-panel glass-panel-strong md:sticky md:top-28">
+        <div className="flex flex-col items-center">
+          <div className="section-kicker mb-6">Profile</div>
           <img
             alt="Profile"
             src="/static/images/alka3.jpg"
-            className="rounded-full w-32 h-32 md:w-52 md:h-52"
+            className="rounded-full w-32 h-32 md:w-52 md:h-52 border-4 border-primary/20 p-1"
           />
-          <h2 className="text-lg md:text-xl mt-2">Mahamadou S. ABOUBACAR A.</h2>
-          <h4 className="text-lg md:text-xl">Senior Consultant</h4>
-          <h5 className="text-lg md:text-xl">
+          <h2 className="text-xl md:text-2xl mt-5 font-semibold text-center">Mahamadou S. ABOUBACAR A.</h2>
+          <h4 className="text-base md:text-lg text-base-content/80">Senior Consultant</h4>
+          <h5 className="text-sm md:text-base tracking-wide text-base-content/60 text-center">
             Data Science | Data Engineering
           </h5>
-          <hr className="border-t-2 border-slate-400 w-1/2 my-5" />
-          <p className="text-sm md:text-base mb-4">
+          <hr className="border-t border-base-content/20 w-full my-6" />
+          <p className="text-sm md:text-base mb-4 rounded-full border border-primary/15 bg-primary/8 px-4 py-2 text-primary">
             Currently working as Freelance Data Engineer consultant
           </p>
-          <p className="text-sm md:text-base text-justify">
+          <p className="text-sm md:text-base text-justify leading-7 text-base-content/78">
             I've worked for {new Date().getFullYear() - 2018}+ years across
             various data science and data engineering roles. I started my career
             as a Research Engineer in machine learning for cyber security, then
@@ -51,18 +54,18 @@ const Resume = ({ navBarHeight }) => {
               href="https://github.com/AlkaSaliss?tab=repositories"
               rel="noopener noreferrer"
               target="_blank"
-              className="text-blue-500"
+              className="link link-primary"
             >
               {" "}
               on github.
             </a>
           </p>
         </div>
-      </div>
-      <div className="w-full md:w-3/5 p-4 md:overflow-y-auto flex-grow">
-        <div className="space-y-8">
-          {/* <section> */}
-            <h2 className="text-lg md:text-xl mb-4">Experience</h2>
+          </div>
+        </div>
+      <div className="w-full flex-grow space-y-6">
+        <div className="section-panel glass-panel glass-panel-strong">
+            <div className="section-kicker mb-5">Experience</div>
             <Experience
               startYear="July 2024"
               endYear="Now"
@@ -136,10 +139,9 @@ const Resume = ({ navBarHeight }) => {
               methods="Multivariate Probit models | Exploratory data analysis"
               tools="R | Stata"
             />
-          {/* </section>
-          <section> */}
-            <hr className="border-t-2 border-blue-500 my-4" />
-            <h2 className="text-lg md:text-xl mb-4">Education</h2>
+        </div>
+        <div className="section-panel glass-panel glass-panel-strong">
+            <div className="section-kicker mb-5">Education</div>
             <Education
               startYear={2020}
               endYear={2020}
@@ -161,10 +163,9 @@ const Resume = ({ navBarHeight }) => {
               schoolName="ENSAE - Dakar, Senegal"
               major="Statistical modelling | Econometrics | Survey Data collection and analysis | Economics"
             />
-            <hr className="border-t-2 border-blue-500 my-4" />
-          {/* </section>
-          <section> */}
-            <h2 className="text-lg md:text-xl mb-4">Skills</h2>
+        </div>
+        <div className="section-panel glass-panel glass-panel-strong">
+            <div className="section-kicker mb-5">Skills</div>
             <SkillBlock blockName="Data Engineering">
               <Skills
                 skill="Data ingestion pipelines on AWS (Lambda, SQS, SNS, S3, Glue, SageMaker)"
@@ -184,7 +185,7 @@ const Resume = ({ navBarHeight }) => {
                 progress={74}
               />
             </SkillBlock>
-            <hr className="border-t border-gray-300 my-4 mx-20" />
+            <hr className="border-t border-base-content/15 my-6" />
             <SkillBlock blockName="Data Science">
               <Skills
                 skill="Linear models | Tree-based models | Clustering techniques (Scikit-learn)"
@@ -203,7 +204,7 @@ const Resume = ({ navBarHeight }) => {
                 progress={80}
               />
             </SkillBlock>
-            <hr className="border-t border-gray-300 my-4 mx-20" />
+            <hr className="border-t border-base-content/15 my-6" />
             <SkillBlock blockName="Software | Web | Mobile Dev">
               <Skills skill="Python" progress={95} />
               <Skills skill="Linux | Bash | Docker" progress={70} />
@@ -213,7 +214,7 @@ const Resume = ({ navBarHeight }) => {
               <Skills skill="Kotlin | Android studio" progress={49} />
               <Skills skill="HTML | CSS" progress={49} />
             </SkillBlock>
-          {/* </section> */}
+        </div>
         </div>
       </div>
     </div>

@@ -129,7 +129,7 @@ const DigitRecognizer = () => {
         <div className="flex flex-col items-center  mx-36 mt-10">
           <canvas
             id="input-img-canvas"
-            className="border border-gray-300 rounded-lg"
+            className="border border-base-content/20 rounded-lg"
             onMouseDown={drawingStart}
             onMouseUp={drawingEnd}
             onMouseMove={draw}
@@ -143,7 +143,7 @@ const DigitRecognizer = () => {
           />
           <div className="flex justify-center mt-6">
             <button
-              className="btn"
+              className="btn btn-outline btn-primary"
               onClick={handleClear}
             >
               Clear Drawing

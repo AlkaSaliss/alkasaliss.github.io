@@ -30,36 +30,34 @@ TabPanel.propTypes = {
 
 const DataViz = ({ navBarHeight }) => {
   const [value, setValue] = useState(0)
+  const tabs = [
+    'Iris 2D Interactive',
+    'Iris 3D plot',
+    'IRIS t-SNE visualization',
+  ]
 
   const handleChange = (newValue) => {
     setValue(newValue)
   }
 
   return (
-    <div className="w-full h-full bg-gray-800" style={{ paddingTop: navBarHeight }}>
-      <div className="w-full">
-        <nav className="flex justify-center">
-          <button
-            className={`px-4 py-2 focus:outline-none ${value === 0 ? 'border-b' : 'border-b border-slate-500'}`}
-            onClick={() => handleChange(0)}
-          >
-            Iris 2D Interactive
-          </button>
-          <button
-            className={`px-4 py-2 focus:outline-none ${value === 1 ? 'border-b' : 'border-b border-slate-500'}`}
-            onClick={() => handleChange(1)}
-          >
-            Iris 3D plot
-          </button>
-          <button
-            className={`px-4 py-2 focus:outline-none ${value === 2 ? 'border-b' : 'border-b border-slate-500'}`}
-            onClick={() => handleChange(2)}
-          >
-            IRIS t-SNE visualization
-          </button>
+    <div className="w-full min-h-screen" style={{ paddingTop: navBarHeight }}>
+      <div className="page-frame py-8">
+        <nav className="mb-6 flex justify-center">
+          <div className="tab-shell glass-panel glass-panel-strong">
+            {tabs.map((tab, index) => (
+              <button
+                key={tab}
+                role="tab"
+                className={`tab-pill ${value === index ? 'tab-pill-active' : ''}`}
+                onClick={() => handleChange(index)}
+              >
+                {tab}
+              </button>
+            ))}
+          </div>
         </nav>
-      </div>
-      <div className="p-4">
+        <div className="rounded-[32px] glass-panel glass-panel-strong p-2 md:p-4">
         <TabPanel value={value} index={0}>
           <IrisAnimated />
         </TabPanel>
@@ -69,6 +67,7 @@ const DataViz = ({ navBarHeight }) => {
         <TabPanel value={value} index={2}>
           <IrisTsne />
         </TabPanel>
+        </div>
       </div>
     </div>
   )
