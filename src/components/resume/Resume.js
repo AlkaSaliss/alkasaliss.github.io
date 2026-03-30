@@ -20,33 +20,32 @@ const Resume = ({ navBarHeight }) => {
             className="rounded-full w-32 h-32 md:w-52 md:h-52 border-4 border-primary/20 p-1"
           />
           <h2 className="text-xl md:text-2xl mt-5 font-semibold text-center">Mahamadou ABOUBACAR</h2>
-          <h4 className="text-base md:text-lg text-base-content/80">Tech Lead Data Consultant</h4>
+          <h4 className="text-base md:text-lg text-base-content/80">Lead Data Engineer</h4>
           <h5 className="text-sm md:text-base tracking-wide text-base-content/60 text-center">
-            Data Engineering | Data Science | Machine Learning
+            Data Engineering | Analytics Platforms | Machine Learning
           </h5>
           <hr className="border-t border-base-content/20 w-full my-6" />
           <p className="text-sm md:text-base mb-4 rounded-full border border-primary/15 bg-primary/8 px-4 py-2 text-primary">
-            Currently working as Freelance - Tech Lead Analytics Data Lab Platform
+            Freelance consultant · Tech Lead Analytics Data Platform
           </p>
           <p className="text-sm md:text-base text-justify leading-7 text-base-content/78">
-            I've worked for {new Date().getFullYear() - 2018}+ years across
-            various data engineering and machine learning roles. Started
-            as a Research Engineer in machine learning for cyber security, then
-            switched to computer vision applied to security video analytics.
+            I am a data engineer and analytics platform lead with{" "}
+            {new Date().getFullYear() - 2018}+ years of experience delivering
+            production-grade data and ML solutions across energy, transport,
+            defense, and consulting environments.
             <br />
-            I later joined Quantmetry (a cutting edge AI consulting company,
-            acquired by Capgemini) as a senior data scientist consultant
-            and worked for various customers ranging from public, defense,
-            transportation, energy sectors on various subjects such as tweets
-            analysis app, web scraping app for supply chain, Reliable AI
-            training content creation, building data processing pipelines for
-            Renewable energy datalake ...
+            I specialize in Databricks, AWS, Spark, SQL, Python, and Terraform
+            to build reliable ingestion pipelines, administer analytics
+            platforms, and help teams industrialize data products and ML use
+            cases.
             <br />
-            In my free time, I am mostly interested in subjects related to
-            Computer Vision, NLP, on-device machine learning and data
-            visualization. That's why I explore high performant languages
-            (C/C++, Rust) and web/mobile development (React/react-native,
-            Kotlin) You can find some of my side projects on this website and
+            My background spans data science, computer vision, NLP, and ML
+            research, which helps me bridge platform engineering with applied
+            AI projects while supporting stakeholders through framing, user
+            enablement, training, and adoption.
+            <br />
+            I continue exploring computer vision, on-device ML, and
+            high-performance languages through side projects on this website and
             also
             <a
               href="https://github.com/AlkaSaliss?tab=repositories"
@@ -67,13 +66,13 @@ const Resume = ({ navBarHeight }) => {
             <Experience
               startYear="July 2024"
               endYear="Now"
-              jobName="Tech Lead - Analytics Data Platform"
+              jobName="Lead Data Engineer - Data & Analytics Platform"
               company="EDF Power Solutions, France"
               team="DataLab - Analytics"
               showSubjectList={false}
-              subject="I helped my customer deploy a Databricks Datalab platform for analytics and ML for all EDF users from various countries and Business Units. I'm currently administering the platform, conducting users upskilling and support sessions, creating data ingestion pipelines from multiple sources (external APIs/Databases, other AWS sources (S3, redshift, RDS, ...)) to help users get data they need for their use cases."
-              methods="Data Ingestion, ETL pipelines, Platform Engineering, Monitoring & Alerting"
-              tools="Databricks / Spark / SQL, AWS (S3, Athena, Redshift, Sagemaker, Glue, IAM), Gitlab, Terraform/Terragrunt"
+              subject="Deployed and now administer a Databricks-based DataLab platform serving analytics and ML use cases across multiple EDF business units and countries. Build ingestion and ETL pipelines from APIs, databases, and AWS services such as S3, Redshift, and RDS, while driving adoption through user enablement, training, and support sessions."
+              methods="Platform Engineering | Data Ingestion | ETL Pipelines | Monitoring & Alerting"
+              tools="Databricks | Spark | SQL | AWS (S3, Athena, Redshift, RDS, SageMaker, Glue, IAM) | GitLab | Terraform | Terragrunt"
             />
             <Experience
               startYear="October 2021"
@@ -83,12 +82,12 @@ const Resume = ({ navBarHeight }) => {
               team="Computer Vision"
               showSubjectList={true}
               subject={[
-                "Worked 2 years at EDF Renouvelables, as tech lead data engineer in a team that builds AWS data pipelines (Lambda/SQS, S3, Athena, Redshift, RDS, EventBridge, Grafana) to ingest and process data coming from solar power sites around the world. The curated data is then used by sites and assets managers to calculate some KPI to assess solar energy production performance",
-                "Built a Web data app (Streamlit) for a customer in Transport sector, to allow them to analyze multiple data sources and produce a formatted Excel report. The app cut the analysis time from 1-2 weeks to less than 10mins, allow users to focus on analysis interpretation and ",
-                "Did consulting work with various customers on different subjects, such as implementing uncertainty quantification techniques in images segmentation of customer in Defense sector, tweets scrapping and analysis (topic modelling, sentiment analysis), web scraping for supply chain, training content creation on reliable AI topics, ...",
+                "Led data engineering work for EDF Renewables within a team building AWS pipelines with Lambda, SQS, S3, Athena, Redshift, RDS, EventBridge, and Grafana to ingest and process data from solar sites worldwide for production-performance KPIs.",
+                "Built a data application for a transport-sector client that consolidated multiple data sources into a formatted Excel reporting workflow, reducing analysis time from 1-2 weeks to less than 10 minutes.",
+                "Delivered consulting engagements spanning uncertainty quantification for image segmentation, tweet scraping and topic or sentiment analysis, supply-chain web scraping, and training content creation on trustworthy AI topics.",
               ]}
-              methods="Data ingestion | Data processing | Machine learning | Deep learning | Data analysis/visualization | Software engineering"
-              tools="AWS | Python | Spark | Pytorch | Scikit-learn | Docker | Linux | Git"
+              methods="Data Engineering | Data Processing | Machine Learning | Deep Learning | Analytics | Software Engineering"
+              tools="AWS | Python | Spark | PyTorch | Scikit-learn | Docker | Linux | Git | Streamlit"
             />
             <Experience
               startYear="Nov 2018"
@@ -99,7 +98,9 @@ const Resume = ({ navBarHeight }) => {
               showSubjectList={true}
               subject={[
                 <>
-                  Worked on machine learning based frameworks for Cyber threat detection. Created a patent for Insiders threat detection using profiling (
+                  Designed machine-learning frameworks for cyber threat
+                  detection and contributed to a patent on insider-threat
+                  detection using user activity profiling (
                   <a
                     href="https://shorturl.at/ucnw8"
                     rel="noopener noreferrer"
@@ -110,10 +111,10 @@ const Resume = ({ navBarHeight }) => {
                   </a>
                   )
                 </>,
-                "Developed computer vision segmentation models for video surveillance analysis",
+                "Developed computer-vision segmentation models for security video analytics and surveillance use cases.",
               ]}
-              methods="Machine learning | Deep learning | Data analysis/visualization | Software engineering"
-              tools="Python | Pytorch | Tensorflow/Keras | Scikit-learn | Docker | Linux | Spark"
+              methods="Machine Learning | Deep Learning | Data Analysis | Software Engineering"
+              tools="Python | PyTorch | TensorFlow/Keras | Scikit-learn | Docker | Linux | Spark"
             />
             <Experience
               startYear="Apr 2018"
@@ -122,8 +123,8 @@ const Resume = ({ navBarHeight }) => {
               company="Equancy, Paris, France"
               team="Data Intelligence"
               showSubjectList={false}
-              subject="Developed a tool to convert natural language questions from business users into SQL queries, to help them gain insight from enterprise data. Used deep learning based sequence-to-sequence models."
-              methods="Sequence-to-sequence Deep Learning models"
+              subject="Developed a sequence-to-sequence NLP prototype that translated business questions into SQL queries so non-technical users could access insights from enterprise data."
+              methods="Sequence-to-sequence Models | NLP"
               tools="Python | Tensorflow/Keras | Spacy | Scikit-learn | AWS"
             />
             <Experience
@@ -133,7 +134,7 @@ const Resume = ({ navBarHeight }) => {
               company="Le Crédit Lyonnais (LCL Bank), Paris region, France"
               team="Quantitative Models Validation"
               showSubjectList={false}
-              subject="Conducted a study to investigate anomalies observed in credit risk related customer data"
+              subject="Analyzed anomalies in customer credit-risk data to support quantitative model validation."
               methods="Regression models | Exploratory data analysis"
               tools="SAS"
             />
@@ -144,8 +145,8 @@ const Resume = ({ navBarHeight }) => {
               company="Laboratoire de Recherches Economiques et Monétaires (LAREM), Dakar, Sénégal"
               team="LAREM"
               showSubjectList={false}
-              subject="Did a study on factors that influence innovation in small & medium enterprises in Ivory-Coast"
-              methods="Multivariate Probit models | Exploratory data analysis | Statistical "
+              subject="Studied the factors influencing innovation in small and medium-sized enterprises in Ivory Coast."
+              methods="Multivariate Probit Models | Exploratory Data Analysis | Statistical Modelling"
               tools="R | Stata"
             />
         </div>
@@ -177,51 +178,51 @@ const Resume = ({ navBarHeight }) => {
             <div className="section-kicker mb-5">Skills</div>
             <SkillBlock blockName="Data Engineering">
               <Skills
-                skill="Data ingestion pipelines on AWS (Lambda, SQS, SNS, S3, Glue, SageMaker)"
+                skill="Databricks, Spark, SQL, and AWS ingestion pipelines"
                 progress={74}
               />
-              <Skills skill="Data warehouse (Redshift, RDS)" progress={74} />
+              <Skills skill="Data warehousing with Redshift, Athena, and RDS" progress={74} />
               <Skills
-                skill="Data processing (Pandas, Polars, Spark)"
+                skill="Data processing with Pandas, Polars, and Spark"
                 progress={90}
               />
               <Skills
-                skill="Monitoring/Alerting (CloudWatch metrics, and alarms, SNS, Grafana)"
+                skill="Monitoring and alerting with CloudWatch, SNS, and Grafana"
                 progress={74}
               />
               <Skills
-                skill="CI/CD (Codecommit, Codebuild, CodePipeline, Codeartifact)"
+                skill="Infrastructure and delivery with Terraform, Terragrunt, and CI/CD"
                 progress={74}
               />
             </SkillBlock>
             <hr className="border-t border-base-content/15 my-6" />
-            <SkillBlock blockName="Data Science">
+            <SkillBlock blockName="ML | Analytics">
               <Skills
-                skill="Linear models | Tree-based models | Clustering techniques (Scikit-learn)"
+                skill="Classical ML with linear models, tree-based models, and clustering"
                 progress={90}
               />
               <Skills
-                skill="Deep Learning (Pytorch, Tensorflow/Keras)"
+                skill="Deep learning with PyTorch and TensorFlow/Keras"
                 progress={90}
               />
               <Skills
-                skill="Data Analysis (Pandas, Numpy, Jupyter)"
+                skill="Data analysis with Pandas, NumPy, and Jupyter"
                 progress={90}
               />
               <Skills
-                skill="Data Viz (d3.js, Matplotlib, Bokeh, Plotly)"
+                skill="Data visualization with d3.js, Matplotlib, Bokeh, and Plotly"
                 progress={80}
               />
             </SkillBlock>
             <hr className="border-t border-base-content/15 my-6" />
-            <SkillBlock blockName="Software | Web | Mobile Dev">
+            <SkillBlock blockName="Software | Delivery">
               <Skills skill="Python" progress={95} />
-              <Skills skill="Linux | Bash | Docker" progress={70} />
+              <Skills skill="Linux, Bash, and Docker" progress={70} />
               <Skills skill="Git" progress={80} />
-              <Skills skill="Javascript | React | React-Native" progress={49} />
-              <Skills skill="C++ | Rust" progress={49} />
-              <Skills skill="Kotlin | Android studio" progress={49} />
-              <Skills skill="HTML | CSS" progress={49} />
+              <Skills skill="Stakeholder enablement, training, and platform support" progress={74} />
+              <Skills skill="JavaScript, React, and React Native" progress={49} />
+              <Skills skill="C++, Rust, and systems experimentation" progress={49} />
+              <Skills skill="Kotlin, Android Studio, HTML, and CSS" progress={49} />
             </SkillBlock>
         </div>
         </div>

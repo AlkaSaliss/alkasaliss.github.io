@@ -173,7 +173,6 @@ const TechnologiesSection = ({ technologies, title, variants, className = 'w-ful
 
 
 const HomePage = () => {
-    const [displayML, setDisplayML] = useState(false)
     const [displayRole, setDisplayRole] = useState(false)
     const [displayTechnologies, setDisplayTechnologies] = useState(false)
     const [isMobile, setIsMobile] = useState(false)
@@ -189,17 +188,17 @@ const HomePage = () => {
         <div className="homepage min-h-screen">
             <div className="page-frame flex flex-col justify-start items-center gap-6 min-h-screen pt-32 pb-10">
                 <div className="w-full max-w-5xl section-panel glass-panel glass-panel-strong">
-                    <div className="section-kicker mb-6">Available for freelancing or Permanent position</div>
+                    <div className="section-kicker mb-6">Open to freelance and permanent opportunities</div>
                     <div className="flex flex-col gap-8">
                         <div className="space-y-4">
-                            <p className="text-sm uppercase tracking-[0.32em] text-base-content/50 text-center">Data Engineering / Data Ops · Data Science · Machine Learning</p>
+                            <p className="text-sm uppercase tracking-[0.32em] text-base-content/50 text-center">Data Platforms · Data Engineering · ML Engineering</p>
                             <div className="space-y-3">
                                 <TypedTitle text="Mahamadou ABOUBACAR" onComplete={() => setDisplayRole(true)} />
-                                {displayRole && <TypedTitle text="Lead Data Consultant" onComplete={() => setDisplayML(true)} />}
+                                {displayRole && <TypedTitle text="Lead Data Engineer" onComplete={() => setDisplayTechnologies(true)} />}
                             </div>
                             <p className="mx-auto max-w-2xl text-center text-base leading-7 text-base-content/72">
-                                I design and administer production-ready data platforms. I can help you build machine learning solutions from business requirements framing to model experimentation and industrialization.
-                                Based on my experience with previous customers, I also intervene in users training and upskilling in data platform usage.
+                                I design and operate production-ready data & analytics platforms on Databricks and AWS. I help teams move from fragmented data sources to reliable ingestion, transformation, and self-service analytics workflows, while bridging data engineering with ML use cases.
+                                I also deliver user enablement, support, and upskilling so data platforms drive adoption as well as technical delivery.
                             </p>
                         </div>
 
@@ -210,10 +209,10 @@ const HomePage = () => {
                     </div>
                 </div>
 
-                {displayRole && (
+                {displayTechnologies && (
                     <div className="grid w-full max-w-5xl gap-6 md:grid-cols-2">
-                        <TechnologiesSection className="w-full" technologies={main_technologies} title="Main tools I use daily across my data engineering, ML/AI and cloud projects for my clients" variants={technoUp} useStaticIcons={isMobile} />
-                        <TechnologiesSection className="w-full" technologies={mobile_web_technologies} title="Side-project stack for mobile, on-device ML, systems languages, and frontend experimentation." variants={technoDown} useStaticIcons={isMobile} />
+                        <TechnologiesSection className="w-full" technologies={main_technologies} title="Core stack I use across analytics platforms, data engineering delivery, and ML enablement projects." variants={technoUp} useStaticIcons={isMobile} />
+                        <TechnologiesSection className="w-full" technologies={mobile_web_technologies} title="Side-project stack for on-device ML, systems programming, mobile, and frontend experimentation." variants={technoDown} useStaticIcons={isMobile} />
                     </div>
                 )}
             </div>
