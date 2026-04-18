@@ -1,0 +1,119 @@
+
+\documentclass[11pt,a4paper,sans]{moderncv}   
+
+% moderncv themes
+\moderncvstyle{classic}                             % 
+\moderncvcolor{blue}                               % 
+
+% character encoding
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{color}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{multirow}
+
+
+
+\usepackage{makecell}
+\renewcommand\theadalign{bc}
+\renewcommand\theadfont{\bfseries}
+\renewcommand\theadgape{\Gape[4pt]}
+\renewcommand\cellgape{\Gape[4pt]}
+
+% adjust the page margins
+\usepackage[top=0.5cm,bottom=0.2cm,right=0.7cm,left=0.75cm]{geometry}
+
+\setlength{\makecvtitlenamewidth}{8cm}
+\renewcommand*{\namefont}{\fontsize{18}{18}\mdseries\upshape}
+\firstname{Mahamadou\textcolor{white}{-}Salissou\vspace{0.2cm}}
+\familyname{ABOUBACAR ALKA}
+\title{Data Scientist/Engineer}
+
+\address{29 Rue Emile Réaubourg, 78200 Mantes La Jolie, France}{}{}
+\phone[mobile]{+33~(0)7~69~22~64~32}
+\email{alkasalissou@gmail.com}
+%\homepage{https://alkai.herokuapp.com}
+\extrainfo{\textbf{Online portfolio}: https://alkai.herokuapp.com\\\textbf{Github}: https://github.com/AlkaSaliss\\\textbf{Stackoverflow}: https://stackoverflow.com/users/7437524/alka\\\textbf{Oline Competitions}: https://zindi.africa/users/alka/competitions}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace*{-1.25cm}
+\section{Professional Experiences}
+	%%\subsection{Stage}
+	\cventry{Nov 2018 - now}{R\&D Machine Learning Engineer}{ATOS / Machine Intelligence for Cyber Security}{Île-de-France}{}{%\newline{}% 
+		\begin{itemize}%
+			\item Developing new computer vision segmentation models to improve the human parts semantic segmentation model currently used in ATOS computer vision product.
+			\item Built a POC around anomaly detection and explainability using HPC machines logs data.
+			\item Built a framework for insiders threat detection models using behavioral approach on cyber security logs data. Co-authored an ongoing patent application on behavioral profiling and anomaly detection using siamese neural networks.
+			\item \textbf{Tools}: Python | Pytorch | PySpark/Pandas | Scikit-learn | Docker | Linux
+	\end{itemize}}
+	
+		\cventry{Apr-Sept 2018}{NLP R\&D intern}{Equancy / Data Intelligence}{Île-de-France}{}{%\newline{}% 
+		\begin{itemize}%
+			\item Built a template to create questions/SQL pairs dataset based on business analysts feedback. Then Built a POC for a system that generates SQL queries from natural language questions using sequence-to-sequence neural networks.
+			\item \textbf{Tools}: Python | Tensorflow/Keras | Spacy | Scikit-learn | AWS
+	\end{itemize}}
+	
+	\cventry{June-Aug 2017}{Statistician intern}{Le Crédit Lyonnais (LCL) / Quantitative Models Validation}{Île-de-France}{}{%\newline{}% 
+		\begin{itemize}%
+			\item Conducted a study and wrote a technical report on risk scoring data quality assessment. The study allowed to identify some bugs in the risk data pipeline.
+			\item \textbf{Tool}: SAS Software
+		\end{itemize}}
+	
+	\cventry{Feb-June 2016}{Statistician/Economist intern}{Laboratoire de Recherches Economiques et Monétaires}{ Dakar/Senegal}{}{%\newline{}% 
+		\begin{itemize}%
+			\item Conducted an empirical study to determine factors influencing innovation in small \& medium enterprises in
+			Ivory-Coast from survey data using Multivariate Probit econometric models
+			\item \textbf{Tools}: R, Stata
+		\end{itemize}}
+	\vspace*{-0.3cm}
+		
+\section{Education}
+\vspace*{-0.2cm}
+
+\cventry{2020}{Data Engineering Nanodegree}{Udacity}{Online}{}{\begin{itemize}
+		\item \textbf{Major}: ETL pipelines building with AWS Redshift, Big data ETL with Spark and AWS EMR, Data pipelines scheduling
+		with Apahe Airflow
+\end{itemize}}
+
+\cventry{2016--2018}{Engineering degree in Data Science / Data Engineering / Statistics}{ENSAI}{Rennes}{}{\begin{itemize}
+		\item \textbf{Major}: Machine Learning | Statistics/Econometrics | Big Data technologies | Software \& Web Development
+	\end{itemize}} 
+
+\cventry{2012--2016}{Engineering degree in Statistics/Economics (Best Student with honors)}{ENSAE}{Dakar/Senegal}{}{\begin{itemize}
+		\item \textbf{Major}: Statistical modelling | Econometrics | Survey Data collection and analysis | Economic
+	\end{itemize}}
+	
+	\vspace*{-0.3cm}
+	\section{Some Side Projects}
+	
+	\cventry{}{Pastai : Watermelon fruits detection}{}{}{}{\begin{itemize}
+			\item Created and annotated watermelon image data, and developed a watermelon YOLO-v5 based detection model. Check the project demo/blog at \textbf{https://bit.ly/3i6xw7o} and the source code at \textbf{https://github.com/AlkaSaliss/Pastai}. Tools include CVAT for data labelling, Pytorch, OpenCV.
+	\end{itemize}}
+	
+	\cventry{}{DEmoClassi : DEmographic information and Emotion Classification}{}{}{}{\begin{itemize}
+			\item Created a python package for training and deploying (as CLI) deep learning models for emotion, age, gender \& race classification from facial expressions images. Check the project blog at \textbf{alkasaliss.github.io/DEmoClassi} and the source code at \textbf{github.com/AlkaSaliss/DEmoClassi}. Tools include Pytorch, OpenCV, Scikit-learn.
+		\end{itemize}}
+	
+	\cventry{}{whichFlower : mobile app for flower species classification}{}{}{}{\begin{itemize}
+			\item Developed a flower classification neural network and embed it in a mobile application for classifying uploaded or camera-captured flower images. Check the project blog at \textbf{github.com/AlkaSaliss/whichFlower} and the source code at \textbf{github.com/AlkaSaliss/whichFlower}. Tools inlude Keras, Tensorflow-Lite, React-Native.
+	\end{itemize}}
+	
+%\vspace*{-0.3cm}
+
+\section{Skills : Data science \& Software Engineering}
+\begin{itemize}
+	\item \textbf{Fluent}: Python, Pytorch, Tensorflow/keras, Pandas/PySpark, Scikit-learn, Matplotlib/Bokeh/Plotly, Git, Docker
+	\item \textbf{Familiar with}: Data engineering tools (AWS Redshift, AWS EMR, Airflow) Web dev (React, HTML/Css, Javascript), Mobile dev (React Native, Kotlin), d3.js
+\end{itemize}
+
+\vspace*{-0.3cm}
+\section{Language}
+French speaking | English (TOEIC score 965/990, TOEFL Score 95/120)
+
+
+\end{document}
+
