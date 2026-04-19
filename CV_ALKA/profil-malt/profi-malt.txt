@@ -1,0 +1,19 @@
+Qui suis-je ?
+Je suis Mahamadou, Lead Data Engineer & Analytics avec +8 ans d'expérience dans la conception, l'industrialisation et l'administration de plateformes Data & IA prêtes pour la production.
+
+Mon parcours hybride, alliant Data Engineering Data Science, me permet de faire le pont entre l'architecture technique complexe et les cas d'usage métiers appliqués. J'accompagne mes clients depuis la phase de cadrage jusqu'à l'adoption par les utilisateurs finaux.
+
+Mon profil hybride (Data Engineering & Data Science) me permet de faire le pont entre architectures techniques complexes et cas d'usage métiers. J'accompagne mes clients du cadrage à l'adoption par les utilisateurs finaux, sur des projets Data & IA.
+
+POURQUOI TRAVAILLER AVEC MOI ?
+Au-delà de mon expertise technique, j'accorde une importance majeure à la pédagogie et à l'accompagnement pour garantir l'adoption des solutions déployées par les utilisateurs cibles. Mes missions clés l'illustrent :
+
+- Tech Lead Data & Analytics Platform (EDF): Déploiement et administration d'un DataLab sur Databricks servant des cas d'usage analytiques et ML à l'échelle internationale. Accompagnement, formation et support aux utilisateurs métiers.
+- Lead Data Engineer (EDF): Création de pipelines AWS serverless complexes (Lambda, SQS, S3, Athena) pour ingérer et traiter les données de performance de sites solaires mondiaux (IoT).
+- Data Apps (Secteur Transport): Développement et déploiement d'une application de consolidation de données multi-sources réduisant le temps d'analyse et de reporting de plusieurs semaines à moins de 10 minutes.
+
+MES STACKS ET TECHNOS :
+Data Engineering & Architecture Cloud: AWS (S3, Athena, Redshift, RDS, Lambda, Glue, EventBridge), Databricks, Apache Spark, SQL, Python, Polars, Pandas, Terraform, Terragrunt, GitLab CI
+Machine Learning & IA : PyTorch, Scikit-Learn, TensorFlow, AWS SageMaker.
+
+
