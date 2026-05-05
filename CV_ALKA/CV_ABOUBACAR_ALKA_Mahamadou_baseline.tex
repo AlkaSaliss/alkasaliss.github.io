@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% moderncv themes
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+% character encoding
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{color}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{makecell}
+\renewcommand\theadalign{bc}
+\renewcommand\theadfont{\bfseries}
+\renewcommand\theadgape{\Gape[4pt]}
+\renewcommand\cellgape{\Gape[4pt]}
+
+% adjust the page margins
+\usepackage[top=0.55cm,bottom=0.35cm,right=0.75cm,left=0.75cm]{geometry}
+
+\setlength{\makecvtitlenamewidth}{8cm}
+\renewcommand*{\namefont}{\fontsize{18}{18}\mdseries\upshape}
+\firstname{Mahamadou\textcolor{white}}
+\familyname{ABOUBACAR}
+\title{Lead Data Engineer \& Analytics Platform}
+
+\address{Ile-de-France}{}{}
+\phone[mobile]{+33~07~69~22~64~32}
+\email{alkasalissou@gmail.com}
+\homepage{https://alkasaliss.github.io}
+\extrainfo{\textbf{GitHub}: https://github.com/AlkaSaliss\\\textbf{Stack Overflow}: https://stackoverflow.com/users/7437524/alka}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-1.2cm}
+
+\section{Profile}
+\cvitem{}{Lead Data Engineer and Analytics Platform Consultant with 8+ years of experience delivering production-ready data and ML solutions across energy, transport, cyber security, and consulting environments.}
+\cvitem{}{I design and operate scalable Databricks and AWS data platforms, build reliable ingestion and ETL/ELT pipelines, and support business adoption through enablement, training, and stakeholder collaboration.}
+\cvitem{}{Hybrid background in Data Engineering and Data Science, with hands-on experience in machine learning, computer vision, and NLP.}
+
+\vspace*{-0.3cm}
+\section{Professional Experience}
+
+\cventry{Jul 2024 -- Present}{Lead Data Engineer - Data \& Analytics Platform}{EDF Power Solutions}{Nanterre, France}{}{
+\begin{itemize}
+\item Deploy and administer a Databricks-based DataLab platform for analytics and ML use cases across multiple entities and countries.
+\item Design and industrialize ingestion and transformation pipelines from APIs, databases, and AWS services in a scalable and reliable architecture.
+\item Drive user adoption through onboarding, support, and enablement sessions for business and technical teams.
+\item \textbf{Tools}: Databricks, Spark, SQL, AWS (S3, Athena, Redshift, RDS, Glue, IAM), GitLab, Terraform, Terragrunt
+\end{itemize}}
+
+\cventry{Oct 2021 -- Jun 2024}{Senior Consultant Data Scientist \& Data Engineer}{Quantmetry / Capgemini}{Paris, France}{}{
+\begin{itemize}
+\item Led data engineering workstreams for EDF Renewables, building AWS pipelines (Lambda, SQS, S3, Athena, Redshift, RDS, EventBridge) to ingest and process global solar-site data for operational KPIs.
+\item Built a transport-sector data application consolidating multi-source data into automated reporting workflows, reducing analysis time from 1--2 weeks to less than 10 minutes.
+\item Delivered consulting assignments in uncertainty quantification for image segmentation, social data analysis, and applied analytics products.
+\item \textbf{Tools}: AWS, Python, Spark, PyTorch, Scikit-learn, Docker, Linux, Git, Streamlit
+\end{itemize}}
+
+\cventry{Nov 2018 -- Oct 2021}{Research Engineer - Machine Learning}{Atos}{Les Clayes-sous-Bois, France}{}{
+\begin{itemize}
+\item Designed machine-learning frameworks for cyber threat detection and co-authored a patent on insider-threat detection using user activity profiling.
+\item Developed computer-vision segmentation models for surveillance and security analytics use cases.
+\item \textbf{Tools}: Python, PyTorch, TensorFlow/Keras, Scikit-learn, Docker, Linux, Spark
+\end{itemize}}
+
+\cventry{Apr 2018 -- Sep 2018}{Deep Learning Intern}{Equancy}{Paris, France}{}{
+\begin{itemize}
+\item Developed an NLP prototype based on sequence-to-sequence models to convert business questions into SQL queries for non-technical users.
+\item \textbf{Tools}: Python, TensorFlow/Keras, SpaCy, Scikit-learn, AWS
+\end{itemize}}
+
+\cventry{Jun 2017 -- Aug 2017}{Statistician Intern}{Le Credit Lyonnais (LCL)}{Ile-de-France, France}{}{
+\begin{itemize}
+\item Conducted data-quality assessment on credit-risk scoring datasets and identified pipeline issues affecting model validation.
+\item \textbf{Tools}: SAS
+\end{itemize}}
+
+\cventry{Feb 2016 -- Jun 2016}{Statistician / Economist Intern}{Laboratoire de Recherches Economiques et Monetaires}{Dakar, Senegal}{}{
+\begin{itemize}
+\item Studied factors influencing innovation in SMEs in Ivory Coast using multivariate Probit econometric models.
+\item \textbf{Tools}: R, Stata
+\end{itemize}}
+
+\vspace*{-0.35cm}
+\section{Education}
+\cventry{2020}{Data Engineering Nanodegree}{Udacity}{Online}{}{
+\begin{itemize}
+\item ETL pipelines with PostgreSQL and Redshift, Big Data processing with Spark/EMR, and workflow orchestration with Airflow.
+\end{itemize}}
+
+\cventry{2016 -- 2018}{Engineering Degree in Data Science / Data Engineering / Statistics}{ENSAI}{Rennes, France}{}{
+\begin{itemize}
+\item Machine Learning, Statistics and Econometrics, Big Data engineering, and software development.
+\end{itemize}}
+
+\cventry{2012 -- 2016}{Engineering Degree in Statistics / Economics (Honors)}{ENSAE}{Dakar, Senegal}{}{
+\begin{itemize}
+\item Statistical modeling, econometrics, survey data collection and analysis, and economics.
+\end{itemize}}
+
+\vspace*{-0.35cm}
+\section{Skills}
+\cvitem{Data Engineering}{Databricks, Spark, SQL, AWS (S3, Athena, Redshift, RDS, Lambda, Glue, EventBridge), ETL/ELT, Data Platform Engineering}
+\cvitem{Programming}{Python, SQL, Bash, Git}
+\cvitem{ML / Analytics}{PyTorch, TensorFlow/Keras, Scikit-learn, Pandas, Polars}
+\cvitem{Cloud \& Delivery}{Terraform, Terragrunt, GitLab CI/CD, Docker, Linux, monitoring and support}
+\cvitem{Functional}{Stakeholder management, user enablement, training, support, and cross-team delivery}
+
+\vspace*{-0.35cm}
+\section{Selected Side Projects}
+\cventry{}{\textbf{Pastai} - Watermelon Detection}{}{}{}{
+\begin{itemize}
+\item Built and annotated image data, then trained a YOLOv5 model for watermelon detection. Source: https://github.com/AlkaSaliss/Pastai
+\end{itemize}}
+\cventry{}{\textbf{DEmoClassi} - Demographic and Emotion Classification}{}{}{}{
+\begin{itemize}
+\item Created a Python package for training and deploying deep-learning models for emotion, age, gender, and race classification. Source: https://github.com/AlkaSaliss/DEmoClassi
+\end{itemize}}
+
+\vspace*{-0.35cm}
+\section{Languages}
+\cvitem{}{French (Fluent) | English (TOEIC 965/990, TOEFL 95/120)}
+
+\end{document}
