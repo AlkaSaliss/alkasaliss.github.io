@@ -1,0 +1,27 @@
+Bonjour  ,
+Je me permets de vous contacter suite à l’analyse de votre profil, qui a particulièrement retenu mon attention au regard de votre expérience en conseil stratégique et de votre capacité à structurer des problématiques complexes dans des environnements data / tech.
+
+Votre parcours semble en adéquation avec une opportunité actuellement ouverte au sein d’une scale‑up tech en forte croissance, sur un rôle de Forward Deployed Engineer avec une forte dimension « problem solving » et proximité client de haut niveau.
+À propos du poste :
+Nous recherchons un Forward Deployed Engineer( précisement Consultant / Problem Solver avec compétences Data) pour piloter le déploiement d’une solution d’optimisation et d’IA au cœur des opérations de sites industriels (luxe, aéronautique, agroalimentaire, etc.). Le poste est basé à Paris, avec des déplacements réguliers chez les clients (France / Europe / US) et s’inscrit dans un contexte de forte accélération produit et business.
+Responsabilités :
+Structurer et analyser des problèmes opérationnels complexes en lien avec la planification et le pilotage de la production.
+Travailler au plus près des équipes client (opérations, direction industrielle, C‑level) pour identifier les leviers de création de valeur et les prioriser.
+Manipuler et analyser la donnée (SQL / Python) pour comprendre le comportement des algorithmes d’optimisation et éclairer les décisions.
+Contribuer à l’adaptation et au paramétrage du moteur d’optimisation aux contextes clients, en lien avec les équipes produit et engineering.
+Mesurer et suivre l’impact des déploiements (gains de CA, marge, réduction de stocks, amélioration de la performance opérationnelle).
+Profil recherché :
+3 à 8 ans d’expérience en cabinet de conseil en stratégie (type McKinsey, BCG, Bain ou équivalent).
+Forte capacité de structuration, d’analyse et de synthèse sur des sujets complexes.
+À l’aise face à des interlocuteurs C‑level et opérationnels, avec une posture de trusted advisor.
+Pas forcément expert technique, mais capable de manipuler du SQL (et idéalement un peu de Python) pour aller au bout des analyses.
+Très bonne maîtrise de l’anglais (clients US, Turquie, Suisse) et appétence pour un rôle impliquant ~50% de déplacements chez les clients.
+Ce poste s’adresse à un profil souhaitant dépasser un rôle de consultant « classique » pour évoluer vers une fonction hybride, à la croisée du conseil, de la data et du produit, avec un impact direct sur le terrain et un niveau élevé d’autonomie.
+
+Perspectives :Parcours évolutif vers un rôle de Senior Forward Deployed Engineer puis, à terme, management d’une équipe FDE à l’échelle internationale, dans un contexte de construction d’une plateforme d’optimisation déployée dans des dizaines voire centaines d’usines.
+Rémunération :
+Pour ce type de parcours (consultant / problem solver avec compétences data), la rémunération se situe à partir de 100k€ de package global, composée d’un fixe attractif, d’une part variable indexée sur la réussite des déploiements et d’un volet equity à discuter selon le niveau d’expérience.
+
+Je vous invite également à me faire parvenir votre CV actualisé afin d’avancer dans le processus si vous souhaitez aller plus loin.
+Dans l’attente de votre retour, je vous remercie pour votre attention.
+Cordialement,

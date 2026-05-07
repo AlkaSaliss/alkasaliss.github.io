@@ -1,0 +1,44 @@
+Great question. Here’s the “decoded” version.
+
+**What This Role Really Is**
+- This is a **hybrid role**: `strategy consultant + data analyst + implementation lead`.
+- “Forward Deployed Engineer” here does **not** mean pure software engineer writing product code all day.
+- It means you are the person who:
+1. Works on-site with industrial clients (ops leaders, plant teams, C-level).
+2. Frames messy business problems into solvable optimization questions.
+3. Uses `SQL`/some `Python` to analyze data and validate model behavior.
+4. Helps configure/adapt their optimization engine to each client context.
+5. Owns value delivery (revenue/margin/stock/performance impact).
+
+**What They Are Actually Hiring For**
+- A **consulting-style problem solver** with enough data fluency to go deep.
+- Someone client-facing, autonomous, and comfortable with ~50% travel.
+- A profile that can bridge **business, data, and product teams**.
+- Likely a “tip-of-the-spear” deployment role in a scale-up GTM motion.
+
+**How It Compares To Your Profile**
+- **Strong match**:
+- You already combine `data engineering + analytics + business impact`.
+- You have consulting experience (`Quantmetry/Capgemini`) and client delivery.
+- You’ve led cross-functional initiatives and quantified outcomes.
+- Energy/industrial-type contexts in your CV align with operations-heavy deployments.
+
+- **Potential gaps / watchouts**:
+- They explicitly value top-tier strategy consulting pedigree (McK/BCG/Bain style); you can still fit, but may need stronger “problem structuring” narrative in interviews.
+- Role seems less “platform building” and more “value consulting + deployment ownership”.
+- High travel (~50%) is a lifestyle filter; must be a deliberate yes.
+- Less deep engineering stack ownership than your current Lead Data Platform trajectory.
+
+**Career Positioning: Is It a Good Move?**
+- Good move if you want: more client ownership, faster business exposure, path to FDE leadership.
+- Less ideal if you want: deep architecture/platform engineering specialization (Databricks/AWS core engineering track).
+
+**What To Ask Recruiter Before Proceeding**
+- `% split`: client-facing problem solving vs hands-on coding vs internal product work.
+- `Success metrics`: what defines a top performer in first 6–12 months.
+- `Travel reality`: weekly pattern, average nights away, long-haul frequency.
+- `Comp details`: fixed/variable/equity ranges and variable trigger mechanics.
+- `Team setup`: who owns product roadmap vs deployment decisions.
+- `Progression`: concrete timeline/criteria to Senior FDE and people management.
+
+If you want, I can draft a **targeted reply to the recruiter** (interested + smart clarifying questions) and a **CV variant for FDE roles** emphasizing problem-solving and C-level impact.

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  7 MAY 2026 12:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  7 MAY 2026 13:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -501,28 +501,13 @@ LaTeX Font Info:    External font `lmex10' loaded for size
  (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-mvs.cfg
 File: mt-mvs.cfg 2006/07/05 v1.1 microtype config. file: Marvosym Euro (RS)
 )
-Underfull \hbox (badness 10000) in paragraph at lines 75--75
-[]\T1/lmss/m/n/10 (+20) Led a 4--person data en-gi-neer-ing stream to de-liver event-driven AWS pipelines
- []
-
-
-Underfull \hbox (badness 1881) in paragraph at lines 82--82
-[]\T1/lmss/m/n/10 (+20) Designed machine-learning frame-work for cy-ber threat de-tec-tion and co-authored a patent on
- []
-
-
-Underfull \hbox (badness 1675) in paragraph at lines 82--82
-\T1/lmss/m/n/10 (+20) insider-threat de-tec-tion us-ing user ac-tiv-ity pro-fil-ing based on Siamese neu-ral net-works. Link:
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 112--112
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\T1/lmss/m/n/10 (+20) Built and de-ployed a Re-act Na-tive + Fire-base An-droid quiz app to help can-di-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 112--112
-\T1/lmss/m/n/10 (+20) dates pre-pare for French na-tion-al-ity ac-qui-si-tion in-ter-view, help-ing 100+ users. Link:
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
+\T1/lmss/m/n/10 (+20) dates pre-pare for the French na-tion-al-ity in-ter-view; used by 100+ users. Link:
  []
 
 [1
@@ -536,18 +521,18 @@ Package rerunfilecheck Info: File `CV_ABOUBACAR_ALKA_Mahamadou.out' has not chan
 (rerunfilecheck)             Checksum: 305B285FA60B5B20DFCB3842F40409C0;365.
  ) 
 Here is how much of TeX's memory you used:
- 13529 strings out of 467525
- 216228 string characters out of 5418982
- 686937 words of memory out of 5000000
+ 13533 strings out of 467525
+ 216284 string characters out of 5418982
+ 686961 words of memory out of 5000000
  42139 multiletter control sequences out of 15000+600000
- 692434 words of font info for 127 fonts, out of 8000000 for 9000
+ 692671 words of font info for 129 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  77i,13n,79p,1089b,461s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbo10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/marvosym/marvosym.pfb>
-Output written on CV_ABOUBACAR_ALKA_Mahamadou.pdf (2 pages, 186579 bytes).
+Output written on CV_ABOUBACAR_ALKA_Mahamadou.pdf (2 pages, 187038 bytes).
 PDF statistics:
- 80 PDF objects out of 1000 (max. 8388607)
- 58 compressed objects within 1 object stream
+ 82 PDF objects out of 1000 (max. 8388607)
+ 60 compressed objects within 1 object stream
  7 named destinations out of 1000 (max. 500000)
  34849 words of extra memory for PDF output out of 35830 (max. 10000000)
 
