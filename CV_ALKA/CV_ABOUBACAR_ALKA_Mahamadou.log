@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  5 MAY 2026 23:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  7 MAY 2026 12:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -443,6 +443,9 @@ Package hyperref Info: Link coloring OFF on input line 38.
 \@outlinefile=\write4
 \openout4 = `CV_ABOUBACAR_ALKA_Mahamadou.out'.
 
+\pagenumberwidth=\skip89
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 38.
 \makecvtitledetailsbox=\box58
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 40.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
@@ -481,8 +484,8 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 \makecvtitlepicturebox=\box59
-\makecvtitledetailswidth=\skip89
-\makecvtitlepicturewidth=\skip90
+\makecvtitledetailswidth=\skip90
+\makecvtitlepicturewidth=\skip91
 
 Underfull \hbox (badness 10000) in paragraph at lines 40--40
 
@@ -497,9 +500,34 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6> on input line 51.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-mvs.cfg
 File: mt-mvs.cfg 2006/07/05 v1.1 microtype config. file: Marvosym Euro (RS)
-) [1
+)
+Underfull \hbox (badness 10000) in paragraph at lines 75--75
+[]\T1/lmss/m/n/10 (+20) Led a 4--person data en-gi-neer-ing stream to de-liver event-driven AWS pipelines
+ []
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}] (./CV_ABOUBACAR_ALKA_Mahamadou.aux)
+
+Underfull \hbox (badness 1881) in paragraph at lines 82--82
+[]\T1/lmss/m/n/10 (+20) Designed machine-learning frame-work for cy-ber threat de-tec-tion and co-authored a patent on
+ []
+
+
+Underfull \hbox (badness 1675) in paragraph at lines 82--82
+\T1/lmss/m/n/10 (+20) insider-threat de-tec-tion us-ing user ac-tiv-ity pro-fil-ing based on Siamese neu-ral net-works. Link:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
+[]\T1/lmss/m/n/10 (+20) Built and de-ployed a Re-act Na-tive + Fire-base An-droid quiz app to help can-di-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
+\T1/lmss/m/n/10 (+20) dates pre-pare for French na-tion-al-ity ac-qui-si-tion in-ter-view, help-ing 100+ users. Link:
+ []
+
+[1
+
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}] [2] (./CV_ABOUBACAR_ALKA_Mahamadou.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -508,18 +536,18 @@ Package rerunfilecheck Info: File `CV_ABOUBACAR_ALKA_Mahamadou.out' has not chan
 (rerunfilecheck)             Checksum: 305B285FA60B5B20DFCB3842F40409C0;365.
  ) 
 Here is how much of TeX's memory you used:
- 13524 strings out of 467525
- 216153 string characters out of 5418982
- 687802 words of memory out of 5000000
- 42137 multiletter control sequences out of 15000+600000
- 689528 words of font info for 125 fonts, out of 8000000 for 9000
+ 13529 strings out of 467525
+ 216228 string characters out of 5418982
+ 686937 words of memory out of 5000000
+ 42139 multiletter control sequences out of 15000+600000
+ 692434 words of font info for 127 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 77i,11n,79p,1089b,452s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 77i,13n,79p,1089b,461s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbo10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsso17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/marvosym/marvosym.pfb>
-Output written on CV_ABOUBACAR_ALKA_Mahamadou.pdf (1 page, 182137 bytes).
+Output written on CV_ABOUBACAR_ALKA_Mahamadou.pdf (2 pages, 186579 bytes).
 PDF statistics:
- 71 PDF objects out of 1000 (max. 8388607)
- 51 compressed objects within 1 object stream
- 6 named destinations out of 1000 (max. 500000)
- 32801 words of extra memory for PDF output out of 35830 (max. 10000000)
+ 80 PDF objects out of 1000 (max. 8388607)
+ 58 compressed objects within 1 object stream
+ 7 named destinations out of 1000 (max. 500000)
+ 34849 words of extra memory for PDF output out of 35830 (max. 10000000)
 
