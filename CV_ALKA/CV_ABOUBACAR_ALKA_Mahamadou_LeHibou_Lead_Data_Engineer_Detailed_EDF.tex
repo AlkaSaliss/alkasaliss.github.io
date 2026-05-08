@@ -1,0 +1,133 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% moderncv themes
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+% character encoding
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{color}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{comment}
+\renewcommand\theadalign{bc}
+\renewcommand\theadfont{\bfseries}
+\renewcommand\theadgape{\Gape[4pt]}
+\renewcommand\cellgape{\Gape[4pt]}
+
+% adjust the page margins
+\usepackage[top=0.55cm,bottom=0.35cm,right=0.75cm,left=0.75cm]{geometry}
+\setlength{\hintscolumnwidth}{3.1cm}
+
+\setlength{\makecvtitlenamewidth}{8cm}
+\renewcommand*{\namefont}{\fontsize{18}{18}\mdseries\upshape}
+\firstname{Mahamadou\textcolor{white}}
+\familyname{ABOUBACAR}
+\title{Lead Data Platform Engineer | AWS \& Databricks}
+
+\extrainfo{
+    \textbf{+33~07~69~22~64~32} \\
+    \textbf{alkasalissou@gmail.com} \\
+    \textbf{https://alkasaliss.github.io} \\
+    \textbf{GitHub: https://github.com/AlkaSaliss}\\ \textbf{Stack Overflow: https://stackoverflow.com/users/7437524/alka}
+}
+
+\begin{document}
+
+\makecvtitle
+\vspace*{-1.2cm}
+
+% \section{Profile}
+% \cvitem{}{Lead Data Platform Engineer with 8+ years of experience delivering cloud-native data platforms on Databricks and AWS in multi-country contexts.}
+% \cvitem{}{Hands-on expertise in Python, PySpark, SQL, DataOps (CI/CD for data pipelines), and end-to-end pipeline ownership from ingestion to analytics delivery.}
+% \cvitem{}{Strong focus on data quality, observability, governance, and platform adoption through technical leadership and cross-functional collaboration.}
+
+\section{Skills}
+\cvitem{\textbf{Data Engineering}}{Databricks, Delta Lake, Unity Catalog, PySpark, SQL, Airflow, Databricks Workflows, Data Modeling, ETL/ELT}
+\cvitem{\textbf{Programming}}{Python, SQL, Bash}
+\cvitem{\textbf{Machine Learning}}{PyTorch, Transformers, Scikit-learn, Computer Vision, LLM/RAG}
+\cvitem{\textbf{Cloud \& DevOps}}{AWS (S3, Lambda, Redshift), Terraform, Terragrunt, GitLab CI, DataOps, CI/CD, CloudWatch, Linux, Docker}
+
+\vspace*{-0.3cm}
+
+\section{Experience}
+
+% \cventry{Jan 2024 -- Present}{Lead Data Engineer - Data \& Analytics Platform}{EDF Power Solutions}{Nanterre, France}{}{
+% \begin{itemize}
+% \item Contributed, in collaboration with the global architect and CloudOps team, to the Terraform-based deployment and administration of a Databricks DataLab platform on AWS for analytics and ML, enabling governed provisioning of workspace resources for new use cases within minutes.
+% \item Built and maintained reusable infrastructure modules to deploy governed Databricks resources, including access groups, service principals, Git integrations, compute policies, SQL endpoints, catalog/schema access patterns, and domain-level permissions.
+% \item Standardized the onboarding of 40+ use cases and team spaces across multiple business teams and geographies by automating repository setup, workspace/account-level access, budget tags, and reusable security guardrails.
+% \item Defined self-service platform guardrails through shared and personal compute policies, serverless SQL endpoints, and controlled permissions, improving platform usability while preserving governance and cost control.
+% \item Implemented a FinOps monitoring framework using tag-enforcement policies and access-controlled dashboards, enabling use case owners to monitor hourly resource consumption and improve cost accountability.
+% \item Industrialized a business-validated analytics use case by refactoring notebooks into orchestrated Airflow DAGs with Databricks Jobs and Slack-based alerting, automating scheduled execution and reducing runtime by 50\%.
+% \item Deployed the solution to monitor wind-turbine critical-component temperatures across 40+ wind sites in the US and Canada.
+% \item Designed and industrialized end-to-end ELT pipelines ingesting data from external APIs, databases, and AWS services in a scalable architecture with monitoring and reliability controls, supporting dozens of DataLab use cases.
+% \item Supported the scaling of user adoption to 100+ users across multiple entities and countries through onboarding, support, and enablement sessions for business and technical teams.
+% \end{itemize}}
+
+\cventry{Jan 2024 -- Present}{Lead Data Engineer - Data \& Analytics Platform}{EDF Power Solutions}{Nanterre, France}{}{
+\begin{itemize}
+\item Contributed, in collaboration with the global Architecture and CloudOps teams, to the Terraform-based deployment and administration of a Databricks DataLab platform on AWS for analytics and ML, enabling governed provisioning of workspace resources for new use cases within minutes.
+\item Built and maintained reusable Terraform modules to deploy governed Databricks resources, including access groups, service principals, Git integrations, compute policies, SQL endpoints, catalog/schema access patterns, and domain-level permissions.
+\item Defined self-service platform guardrails through shared and personal compute policies, serverless SQL endpoints, and controlled permissions, improving platform usability while preserving governance and cost control.
+\item Standardized onboarding to Databricks for 40+ use cases and team spaces across multiple business teams and geographies by automating repository setup, workspace/account-level access, budget tags, and reusable security guardrails.
+\item Implemented a FinOps monitoring framework using tag-enforcement policies and access-controlled dashboards, enabling use case owners to monitor hourly resource consumption and improve cost accountability.
+\item Implemented Cookiecutter based templates to bootstrap industrialization repositories containing CI-enbaled python package skeleton and Airflow DAGs deployment. This standardizes industrialization process across all our use cases.
+\item Industrialized a business-validated analytics use case by refactoring notebooks into Airflow DAGs orchestrating Databricks Jobs with Slack-based alerting, automating scheduled execution and reducing runtime by 50\%; the solution monitors wind-turbine critical-component temperatures across 40+ wind sites in the US and Canada.
+\item Designed and industrialized end-to-end ELT pipelines ingesting data from external APIs, databases, and AWS services in a scalable architecture with monitoring and reliability controls, while also supporting adoption by 100+ users across multiple entities and countries through onboarding, support, and enablement sessions.
+\end{itemize}}
+
+\cventry{Oct 2021 -- Jan 2024}{Senior Consultant Data Science \& Engineering}{Quantmetry (Capgemini)}{Paris, France}{}{
+\begin{itemize}
+\item Led a 4-person data engineering stream at EDF to deliver event-driven AWS pipelines (SQS, SNS, S3, Lambda, Redshift), standardizing and exposing global solar-site IoT data through Grafana dashboards for KPI reporting across 5+ countries.
+\item Reduced information search time from 0.5--1h to <10min by building Redshift-backed Grafana dashboards; adopted daily by 10+ SME users for solar and wind operational metadata access.
+\item Reduced production incidents by 66\% on a legacy pipeline over 6 months by implementing CloudWatch metrics and alarms to detect and correct resource saturation before failures.
+\item Helped SAVAC-LACROIX reduce analytical report generation time from 1--2 weeks to <1h and eliminate data errors by building and deploying a Streamlit app consolidating multi-source mobility data and auto-generating Excel deliverables for RFP responses.
+\item Automated social media data collection, analysis, and visualization for UNEDIC's Communication department by building a Dash/Plotly dashboard backed by a Cloudera-based Spark pipeline.
+\end{itemize}}
+
+\cventry{Nov 2018 -- Oct 2021}{Machine Learning Research Engineer}{Atos}{Paris, France}{}{
+\begin{itemize}
+\item Designed a machine-learning framework for cyber threat detection and co-authored a patent on insider-threat detection using user activity profiling with Siamese neural networks (EPO application: EP21305423, \href{https://register.epo.org/application?number=EP21305423}{EPO record}).
+\item Developed computer-vision segmentation models used in Security video streams Analytics Platform.
+\end{itemize}
+}
+
+\cventry{Apr 2018 -- Sep 2018}{Machine Learning Research Intern}{Equancy}{Paris, France}{}{
+\begin{itemize}
+\item Prototyped a Slack-based chatbot that converts business questions into SQL queries, allowing non-technical users to query enterprise data; collected training data and trained a sequence-to-sequence neural network powering the system.
+\end{itemize}
+}
+
+\vspace*{-0.35cm}
+\section{Education}
+\cventry{2020}{Data Engineering Nanodegree}{Udacity}{Online}{}{
+\begin{itemize}
+\item ETL pipelines with PostgreSQL and Redshift, Big Data processing with Spark/EMR, and workflow orchestration with Airflow.
+\end{itemize}}
+
+\cventry{2016 -- 2018}{Engineering Degree in Machine Learning \& Big Data}{ENSAI}{Rennes, France}{}{
+\begin{itemize}
+\item Machine Learning, Statistics and Econometrics, Big Data engineering, and software development.
+\end{itemize}}
+
+\cventry{2012 -- 2016}{Engineering Degree in Statistics \& Econometrics (Graduated top of the class)}{ENSAE}{Dakar, Senegal}{}{
+\begin{itemize}
+\item Statistical modeling, econometrics, survey data collection and analysis, economics.
+\end{itemize}}
+
+\vspace*{-0.35cm}
+\section{Side Projects}
+\cventry{}{\textbf{FreNQuizz}}{}{}{}{
+\begin{itemize}
+\item Built and deployed a React Native + Firebase Android quiz app to help candidates prepare for the French nationality interview; used by 100+ users. Link: https://play.google.com/store/apps/details?id=com.alkaliss.FreNQuizz
+\end{itemize}}
+\cventry{}{\textbf{DEmoClassi} - Demographic and Emotion Classification}{}{}{}{
+\begin{itemize}
+\item Created a Python package for training and deploying deep-learning models for emotion, age, gender, and race classification based on facial expressions. Link: https://github.com/AlkaSaliss/DEmoClassi
+\end{itemize}}
+
+\end{document}
