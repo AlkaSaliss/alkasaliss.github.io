@@ -1,7 +1,7 @@
 //App.js
 
 import React, { useState } from 'react'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route } from 'react-router'
 import './App.css'
 import NavBar from './components/Home/NavBar'
 import HomePage from './components/Home/HomePage'
